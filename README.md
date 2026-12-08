@@ -7,7 +7,6 @@ https://charly010.github.io/option-probability-calculator/
 ## Fonctionnalités
 
 - Calcul de la probabilité d'expiration OTM.
-- Estimation du prix théorique d'un CALL ou PUT.
 - Prise en compte de la volatilité implicite (IV).
 - Prise en compte du taux sans risque et du rendement du dividende.
 - Calcul automatique à chaque modification des paramètres.
