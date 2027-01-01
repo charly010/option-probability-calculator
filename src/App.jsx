@@ -51,8 +51,8 @@ export default function App() {
               </div>
 
               <div className="row g-3">
-                <Field label="Prix du sous-jacent" name="spot" value={values.spot} onChange={update} min="0.01" />
-                <Field label="Strike" name="strike" value={values.strike} onChange={update} min="0.01" />
+                <Field label="Prix du sous-jacent" name="spot" value={values.spot} onChange={update} min="1" />
+                <Field label="Strike" name="strike" value={values.strike} onChange={update} min="1" />
                 <Field label="Volatilité implicite (IV)" name="iv" value={values.iv} onChange={update} suffix="%" min="0" />
                 <Field label="Jours avant expiration (DTE)" name="dte" value={values.dte} onChange={update} suffix="jours" min="0" step="1" />
                 <Field label="Taux sans risque" name="rate" value={values.rate} onChange={update} suffix="%" />
